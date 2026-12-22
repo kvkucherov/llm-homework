@@ -1,0 +1,75 @@
+{
+  "plain": {
+    "base": {
+      "accuracy": 0.4033333333333333,
+      "answer_share": 0.9333333333333333
+    },
+    "dpo": {
+      "accuracy": 0.4533333333333333,
+      "answer_share": 0.9266666666666666
+    },
+    "dpo_beta": {
+      "accuracy": 0.47333333333333333,
+      "answer_share": 0.93
+    },
+    "grpo": {
+      "accuracy": 0.52,
+      "answer_share": 0.92
+    }
+  },
+  "worked": {
+    "base": {
+      "accuracy": 0.37666666666666665,
+      "answer_share": 0.8866666666666667
+    },
+    "dpo": {
+      "accuracy": 0.4666666666666667,
+      "answer_share": 0.9466666666666667
+    },
+    "dpo_beta": {
+      "accuracy": 0.44,
+      "answer_share": 0.9566666666666667
+    },
+    "grpo": {
+      "accuracy": 0.44,
+      "answer_share": 0.94
+    }
+  },
+  "finish": {
+    "base": {
+      "accuracy": 0.4166666666666667,
+      "answer_share": 0.96
+    },
+    "dpo": {
+      "accuracy": 0.4533333333333333,
+      "answer_share": 0.96
+    },
+    "dpo_beta": {
+      "accuracy": 0.47,
+      "answer_share": 0.9766666666666667
+    },
+    "grpo": {
+      "accuracy": 0.52,
+      "answer_share": 0.95
+    }
+  },
+  "selected": true,
+  "finish_final": {
+    "base": {
+      "accuracy": 0.4166666666666667,
+      "answer_share": 0.98
+    },
+    "dpo": {
+      "accuracy": 0.4533333333333333,
+      "answer_share": 0.96
+    },
+    "dpo_beta": {
+      "accuracy": 0.47,
+      "answer_share": 0.9766666666666667
+    },
+    "grpo": {
+      "accuracy": 0.52,
+      "answer_share": 0.95
+    }
+  }
+}

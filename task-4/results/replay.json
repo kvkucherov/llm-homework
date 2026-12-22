@@ -1,0 +1,19 @@
+{
+  "dpo": {
+    "total": 48,
+    "numeric_matches": 47,
+    "both_missing": 0,
+    "differing_ids": [
+      "t_1273"
+    ]
+  },
+  "grpo": {
+    "total": 48,
+    "numeric_matches": 44,
+    "both_missing": 2,
+    "differing_ids": [
+      "t_0633",
+      "t_0756"
+    ]
+  }
+}

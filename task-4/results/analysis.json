@@ -1,0 +1,135 @@
+{
+  "table": [
+    {
+      "name": "base",
+      "method": "base",
+      "generations": 0,
+      "train_minutes": 0,
+      "dev_accuracy": 0.416667,
+      "mean_answer_tokens": 101.4
+    },
+    {
+      "name": "dpo",
+      "method": "dpo",
+      "generations": 1024,
+      "train_minutes": 5.32,
+      "dev_accuracy": 0.453333,
+      "mean_answer_tokens": 121.8
+    },
+    {
+      "name": "dpo_beta",
+      "method": "dpo",
+      "generations": 1024,
+      "train_minutes": 1.32,
+      "dev_accuracy": 0.47,
+      "mean_answer_tokens": 115.8
+    },
+    {
+      "name": "grpo",
+      "method": "grpo",
+      "generations": 1024,
+      "train_minutes": 39.23,
+      "dev_accuracy": 0.52,
+      "mean_answer_tokens": 115.11
+    }
+  ],
+  "resources": {
+    "base": {},
+    "dpo": {
+      "name": "dpo",
+      "generations": 1024,
+      "train_minutes": 5.319382952383338,
+      "peak_gib": 6.876645088195801,
+      "gpu": "Tesla T4",
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "train_steps": 36,
+      "versions": {
+        "torch": "2.14.1+cu130",
+        "trl": "1.19.0",
+        "peft": "0.22.0",
+        "transformers": "5.27.0",
+        "accelerate": "1.16.0"
+      }
+    },
+    "dpo_beta": {
+      "name": "dpo_beta",
+      "generations": 1024,
+      "train_minutes": 1.3216305635499945,
+      "peak_gib": 6.877240180969238,
+      "gpu": "Tesla T4",
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "train_steps": 36,
+      "versions": {
+        "torch": "2.14.1+cu130",
+        "trl": "1.19.0",
+        "peft": "0.22.0",
+        "transformers": "5.27.0",
+        "accelerate": "1.16.0"
+      }
+    },
+    "grpo": {
+      "name": "grpo",
+      "generations": 1024,
+      "train_minutes": 39.22999153385,
+      "peak_gib": 5.7542243003845215,
+      "gpu": "Tesla T4",
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "train_steps": 128,
+      "versions": {
+        "torch": "2.14.1+cu130",
+        "trl": "1.19.0",
+        "peft": "0.22.0",
+        "transformers": "5.27.0",
+        "accelerate": "1.16.0"
+      }
+    }
+  },
+  "audit": {
+    "base": {
+      "correct": 125,
+      "short_correct": []
+    },
+    "dpo": {
+      "correct": 136,
+      "short_correct": []
+    },
+    "dpo_beta": {
+      "correct": 141,
+      "short_correct": []
+    },
+    "grpo": {
+      "correct": 156,
+      "short_correct": []
+    }
+  },
+  "paired_tests": {
+    "dpo": {
+      "only_new": 37,
+      "only_base": 26,
+      "p_value": 0.20736789985685422,
+      "delta": 0.036666666666666625
+    },
+    "dpo_beta": {
+      "only_new": 39,
+      "only_base": 23,
+      "p_value": 0.05589722669971113,
+      "delta": 0.05333333333333329
+    },
+    "grpo": {
+      "only_new": 51,
+      "only_base": 20,
+      "p_value": 0.00030316341355849296,
+      "delta": 0.10333333333333333
+    }
+  },
+  "test_format": {
+    "base": 0.9802880970432145,
+    "dpo": 0.9620924943138741,
+    "grpo": 0.9529946929492039
+  },
+  "collection": {
+    "generations": 1024,
+    "pairs": 142,
+    "minutes": 18.323342552966658
+  }
+}

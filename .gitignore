@@ -14,6 +14,17 @@ runs/
 *.log
 
 .ipynb_checkpoints/
+task-4/__pycache__/
+task-4/data/
+task-4/runs/
+task-4/results/*
+!task-4/results/dev_answers_*.jsonl
+!task-4/results/reward_history.json
+!task-4/results/analysis.json
+!task-4/results/prompt_comparison.json
+!task-4/results/replay.json
+task-4/adapter_*/
+task-4/*.zip
 
 outputs/
 
