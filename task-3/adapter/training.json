@@ -1,0 +1,21 @@
+{
+  "config": "lora8_attn",
+  "checkpoint": "full",
+  "rank": 8,
+  "alpha": 16,
+  "scope": "attention",
+  "quantized": false,
+  "trainable_params": 2757120,
+  "train_minutes": 9.428891881800004,
+  "peak_memory_gb": 8.265609741210938,
+  "gpu": "Tesla T4",
+  "steps": 150,
+  "updates": 150,
+  "seen_examples": 2400,
+  "selected": 2400,
+  "retained": 2400,
+  "seed": 42,
+  "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "torch_version": "2.14.1+cu130",
+  "cuda_version": "13.0"
+}
