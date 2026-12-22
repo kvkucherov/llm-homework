@@ -1,5 +1,7 @@
 # LoRA для вызова инструментов
 
+Ссылка на опубликованный адаптер: [LoRA-адаптер](https://github.com/kvkucherov/llm-homework/releases/tag/task-3)
+
 `Qwen/Qwen3.5-0.8B` возвращает JSON-массив вызовов для запроса и переданного списка инструментов. Данные и официальный `score.py` взяты из [материалов курса](https://github.com/Dustin-RS/LLM_MIPT/tree/6bd8165e1b533c07225363bdc9271e70e660ed25/homeworks/hw03_lora_tools). Исходный датасет — [Salesforce/xlam-function-calling-60k](https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k), CC BY 4.0.
 
 ## Запуск в бесплатном Google Colab
